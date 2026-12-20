@@ -1,0 +1,11 @@
+# Never commit private or bulky files
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.zip
+*.tar.gz
+.env
+*.env
+private-values.txt
+HANDOFF.md
